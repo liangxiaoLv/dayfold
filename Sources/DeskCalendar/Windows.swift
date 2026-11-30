@@ -262,7 +262,7 @@ final class Workspace: ObservableObject {
     func openOverview() {
         guard !restarting else { return }
         if overview == nil {
-            let win = window(title: "任务总览", size: CGSize(width: 660, height: 500), resizable: true)
+            let win = window(title: "任务总览", size: CGSize(width: 850, height: 560), resizable: true)
             win.minSize = CGSize(width: 450, height: 320)
             win.contentView = host(Overview(space: self, store: store))
             overview = win
