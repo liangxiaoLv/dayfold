@@ -4,14 +4,14 @@
 
 ## 下载与安装
 
-**[下载折历 v0.1.4（macOS 通用 DMG）](https://github.com/liangxiaoLv/dayfold/releases/download/v0.1.4/Dayfold-0.1.4-macOS-universal.dmg)**
+**[下载折历 v0.1.5（macOS 通用 DMG）](https://github.com/liangxiaoLv/dayfold/releases/download/v0.1.5/Dayfold-0.1.5-macOS-universal.dmg)**
 
 适用于 macOS 14 及以上版本，支持 Apple 芯片和 Intel Mac。
 
 1. 双击下载的 DMG，将「折历」拖到旁边的「Applications（应用程序）」文件夹。
 2. 从「应用程序」打开「折历」，即可在桌面查看本周的待办。
 
-v0.1.4 尚未经过 Apple 公证。若首次打开时提示无法验证开发者，确认安装包来自本仓库后，可前往「系统设置 → 隐私与安全性」选择「仍要打开」。[Apple 官方说明](https://support.apple.com/zh-cn/102445) · [版本说明与 SHA-256 校验值](https://github.com/liangxiaoLv/dayfold/releases/tag/v0.1.4)
+v0.1.5 尚未经过 Apple 公证。若首次打开时提示无法验证开发者，确认安装包来自本仓库后，可前往「系统设置 → 隐私与安全性」选择「仍要打开」。[Apple 官方说明](https://support.apple.com/zh-cn/102445) · [版本说明与 SHA-256 校验值](https://github.com/liangxiaoLv/dayfold/releases/tag/v0.1.5)
 
 ## 检查更新
 
@@ -56,6 +56,8 @@ v0.1.4 尚未经过 Apple 公证。若首次打开时提示无法验证开发者
 宽度充足时，周视图将七天并排。窄屏时按周内顺序分行，保留可读字号。任务较多时优先露出各天的日期和待办摘要，点击“还有 N 项”展开当天完整清单。切换布局时保留键盘焦点，以短过渡呈现变化，并尊重系统的减弱动态效果设置。
 
 ## 总览与完成进度
+
+在日期目录切换「全部任务」「今天」「本周」「本月」或「指定日期」，再按标题、完成状态和优先级筛选。窗口较窄时，日期目录会收为下拉菜单。列表按日程日期分组，分别显示执行日期与截止日期。跨天任务只要与所选时段有重叠就会出现。
 
 每项任务在总览中只占一行。进度显示已勾选天数和任务覆盖的总天数。每次勾选计入对应日期的完成统计，所有日期都勾选后，整项任务才算完成。
 
